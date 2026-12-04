@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest something uSync.Complete could do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Tell us the problem or the job you're trying to get done. It helps us more than a description of the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like it to work?
+  - type: textarea
+    id: workaround
+    attributes:
+      label: What do you do now?
+      description: Any workaround you use today, or other tools you've tried.
+  - type: input
+    id: complete-version
+    attributes:
+      label: uSync.Complete version
+      placeholder: e.g. 17.8.0

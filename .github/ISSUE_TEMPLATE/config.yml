@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://docs.jumoo.co.uk/usync/category/usynccomplete
+    about: Setup, configuration and guides for every uSync.Complete package.
+  - name: Report a security problem
+    url: https://github.com/Jumoo/uSync.Complete.Issues/blob/main/SECURITY.md
+    about: Please email security problems to us. Don't open a public issue.
+  - name: Issues with the free uSync packages
+    url: https://github.com/Jumoo/uSync/issues
+    about: uSync and uSync.Core have their own tracker.
+  - name: Licences and other support
+    url: https://jumoo.co.uk/usync/support/
+    about: Licence questions, support contracts, or anything you would rather not post in public.

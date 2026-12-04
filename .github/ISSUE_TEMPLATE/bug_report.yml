@@ -1,0 +1,78 @@
+name: Bug report
+description: Something in uSync.Complete isn't working the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please search the [existing issues](https://github.com/Jumoo/uSync.Complete.Issues/issues?q=is%3Aissue) first, in case someone has already hit it.
+
+        Security problems go by email, not here. See [SECURITY.md](https://github.com/Jumoo/uSync.Complete.Issues/blob/main/SECURITY.md).
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      description: Which part of uSync.Complete is it in? Pick more than one if you need to.
+      multiple: true
+      options:
+        - Publisher
+        - Exporter
+        - Snapshots
+        - TimeMachine
+        - PeopleEdition
+        - Files
+        - Restore points
+        - Licensing
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect to happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we make it happen on our own site?
+      placeholder: |
+        1. Go to ...
+        2. Click on ...
+        3. See error
+    validations:
+      required: true
+  - type: input
+    id: umbraco-version
+    attributes:
+      label: Umbraco version
+      placeholder: e.g. 17.3.2
+    validations:
+      required: true
+  - type: input
+    id: usync-version
+    attributes:
+      label: uSync version
+      placeholder: e.g. 17.6.4
+    validations:
+      required: true
+  - type: input
+    id: complete-version
+    attributes:
+      label: uSync.Complete version
+      placeholder: e.g. 17.8.0
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: |
+        Anything about your setup that might matter. For Publisher, say how the sites connect (versions on each end, load balancing, hosting such as Azure or Umbraco Cloud). Mention other packages if you think they're involved.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and screenshots
+      description: Error messages, log entries from the Umbraco log viewer, or screenshots. Please remove keys, passwords and anything else private first.
