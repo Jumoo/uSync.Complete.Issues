@@ -12,6 +12,8 @@ uSync.Complete is the paid add-on for [uSync](https://github.com/Jumoo/uSync). I
 - [Documentation](https://docs.jumoo.co.uk/usync/category/usynccomplete)
 - [Product page and pricing](https://jumoo.co.uk/usync/complete/)
 
+![Pushing a page to another site with uSync.Publisher](Assets/publisher-publish-overlay.gif)
+
 ## What's in it
 
 | Package | What it does |
@@ -43,6 +45,8 @@ uSync.Complete follows the Umbraco major version.
 | 17 | 17.x |
 
 Support dates for each version are on the [Jumoo support lifecycle](https://docs.jumoo.co.uk/SupportLifecycles) page.
+
+What changed in each release: [v17 changelog](CHANGELOG-V17.md), [v18 changelog](CHANGELOG-V18.md).
 
 ## Before you open an issue
 
