@@ -1,8 +1,7 @@
 # uSync.Complete
 
-[![uSync.Complete versions](https://releases.jumoo.co.uk/badges/uSync.Complete.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Complete)
-
-[![NuGet downloads](https://img.shields.io/nuget/dt/uSync.Complete)](https://www.nuget.org/packages/uSync.Complete)
+[![uSync.Complete versions](https://releases.jumoo.co.uk/badges/versions/uSync.Complete.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Complete)
+[![uSync.Complete downloads](https://releases.jumoo.co.uk/badges/downloads/uSync.Complete.svg)](https://www.nuget.org/packages/uSync.Complete)
 
 This is the public issue tracker for uSync.Complete. The source code is private, so bug reports, questions and feature requests all come here.
 
