@@ -46,7 +46,7 @@ uSync.Complete follows the Umbraco major version.
 
 Support dates for each version are on the [Jumoo support lifecycle](https://docs.jumoo.co.uk/SupportLifecycles) page.
 
-What changed in each release: [v17 changelog](CHANGELOG-V17.md), [v18 changelog](CHANGELOG-V18.md).
+What changed in each release: [v17 changelog](CHANGELOG-V17.md), [v18 changelog](CHANGELOG-V18.md), [v19 changelog](CHANGELOG-V19.md).
 
 ## Before you open an issue
 
